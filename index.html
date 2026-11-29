@@ -4,8 +4,44 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google-site-verification" content="Xzaf60VQjKrXnD_ZfA2hqVOP8PiPVWY5xEo3wv2mONI" />
-    <title>Manoj Karnekar - Robotics, AI Lead Engineer & Physicist</title>
+
+    <title>Manoj Karnekar | Robotics Lead – Autonomous Robots &amp; Robot Learning</title>
+    <meta name="description" content="Manoj Karnekar, Robotics Lead at Flo Mobility in Bengaluru. Autonomous mobile robots, traversability estimation and robot learning (world action models).">
+    <meta name="author" content="Manoj Karnekar">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://manojkarnekar.github.io/">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A4%96%3C/text%3E%3C/svg%3E">
+
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Manoj Karnekar | Robotics Lead">
+    <meta property="og:description" content="Autonomous mobile robots, traversability estimation and robot learning.">
+    <meta property="og:url" content="https://manojkarnekar.github.io/">
+    <meta name="twitter:card" content="summary">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Manoj Karnekar",
+      "url": "https://manojkarnekar.github.io/",
+      "jobTitle": "Robotics Lead",
+      "worksFor": { "@type": "Organization", "name": "Flo Mobility Pvt. Ltd." },
+      "affiliation": { "@type": "CollegeOrUniversity", "name": "Indian Institute of Science" },
+      "alumniOf": [
+        { "@type": "CollegeOrUniversity", "name": "Indian Institute of Technology Bombay" },
+        { "@type": "CollegeOrUniversity", "name": "University of Mumbai" }
+      ],
+      "address": { "@type": "PostalAddress", "addressLocality": "Bengaluru", "addressRegion": "Karnataka", "addressCountry": "IN" },
+      "sameAs": [
+        "https://www.linkedin.com/in/manoj-kar/",
+        "https://github.com/manojkarnekar"
+      ],
+      "knowsAbout": ["Robotics", "Autonomous navigation", "Traversability estimation", "Robot learning", "World models", "SLAM"]
+    }
+    </script>
+
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <noscript><style>.fade-in { opacity: 1 !important; transform: none !important; }</style></noscript>
     <style>
         * {
             margin: 0;
@@ -15,7 +51,7 @@
 
         :root {
             --primary-color: #0066cc;
-            --secondary-color: #00ff88;
+            --secondary-color: #8b5cf6;
             --accent-color: #ff6b35;
             --dark-bg: #0a0a0a;
             --card-bg: #1a1a1a;
@@ -36,6 +72,11 @@
 
         html {
             scroll-behavior: smooth;
+        }
+
+        a:focus-visible, .btn:focus-visible, .pdf-btn:focus-visible {
+            outline: 3px solid var(--secondary-color);
+            outline-offset: 3px;
         }
 
         nav {
@@ -105,7 +146,7 @@
         }
 
         .hero {
-            height: 100vh;
+            min-height: 100vh;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -119,7 +160,7 @@
             position: absolute;
             width: 200%;
             height: 200%;
-            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="20" cy="20" r="2" fill="%23ffffff" opacity="0.1"><animate attributeName="opacity" values="0.1;0.3;0.1" dur="3s" repeatCount="indefinite"/></circle><circle cx="80" cy="40" r="1" fill="%2300ff88" opacity="0.2"><animate attributeName="opacity" values="0.2;0.5;0.2" dur="2s" repeatCount="indefinite"/></circle><circle cx="40" cy="80" r="1.5" fill="%230066cc" opacity="0.15"><animate attributeName="opacity" values="0.15;0.4;0.15" dur="4s" repeatCount="indefinite"/></circle></svg>') repeat;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="20" cy="20" r="2" fill="%23ffffff" opacity="0.1"><animate attributeName="opacity" values="0.1;0.3;0.1" dur="3s" repeatCount="indefinite"/></circle><circle cx="80" cy="40" r="1" fill="%238b5cf6" opacity="0.2"><animate attributeName="opacity" values="0.2;0.5;0.2" dur="2s" repeatCount="indefinite"/></circle><circle cx="40" cy="80" r="1.5" fill="%230066cc" opacity="0.15"><animate attributeName="opacity" values="0.15;0.4;0.15" dur="4s" repeatCount="indefinite"/></circle></svg>') repeat;
             animation: float 20s ease-in-out infinite;
         }
 
@@ -132,7 +173,7 @@
             text-align: center;
             z-index: 2;
             max-width: 800px;
-            padding: 0 2rem;
+            padding: 6rem 2rem 2rem;
         }
 
         .hero h1 {
@@ -185,7 +226,7 @@
 
         .btn-primary {
             background: var(--gradient-3);
-            color: white;
+            color: #04121f;
         }
 
         .btn-secondary {
@@ -246,6 +287,29 @@
             line-height: 1.8;
         }
 
+        .about-text p {
+            margin-bottom: 1.2rem;
+        }
+
+        .interest-list {
+            list-style: none;
+            margin-top: 0.5rem;
+        }
+
+        .interest-list li {
+            margin-bottom: 0.4rem;
+            padding-left: 1.2rem;
+            position: relative;
+        }
+
+        .interest-list li::before {
+            content: '▶';
+            position: absolute;
+            left: 0;
+            color: var(--accent-color);
+            font-size: 0.8rem;
+        }
+
         .skills-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -282,6 +346,10 @@
             color: var(--secondary-color);
             margin-bottom: 1rem;
             font-size: 1.3rem;
+        }
+
+        .skill-category p {
+            margin-bottom: 0.5rem;
         }
 
         .timeline {
@@ -328,7 +396,7 @@
         }
 
         .company {
-            color: var(--primary-color);
+            color: #5aa9ff;
             font-size: 1.1rem;
             margin-bottom: 0.5rem;
         }
@@ -439,9 +507,18 @@
             .nav-links { display: none; }
             .hero h1 { font-size: 2.5rem; }
             .about-content { grid-template-columns: 1fr; text-align: center; }
+            .interest-list { text-align: left; }
             .cta-buttons { flex-direction: column; align-items: center; }
             .timeline { padding-left: 1rem; }
             .timeline-item { margin-left: 1rem; }
+            .projects-grid, .msp-grid { grid-template-columns: 1fr; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            .hero::before { animation: none; }
+            .hero h1, .hero .subtitle, .hero .description, .cta-buttons { animation: none; }
+            .fade-in { transition: none; }
         }
 
         .fade-in {
@@ -493,7 +570,6 @@
             color: #ffffff;
         }
 
-        /* ── Master's project PDF cards ── */
         .msp-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
@@ -517,7 +593,7 @@
         .msp-header {
             padding: 1.5rem 2rem 1.2rem;
             background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
-            color: white;
+            color: #04121f;
         }
 
         .msp-header .project-title {
@@ -525,8 +601,7 @@
         }
 
         .msp-header .msp-tag {
-            font-size: 0.85rem;
-            opacity: 0.85;
+            font-size: 0.9rem;
             margin-top: 0.2rem;
         }
 
@@ -547,7 +622,7 @@
             padding: 10px 22px;
             border-radius: 50px;
             background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
-            color: white;
+            color: #04121f;
             font-weight: 600;
             font-size: 0.95rem;
             text-decoration: none;
@@ -557,6 +632,31 @@
         .pdf-btn:hover {
             transform: translateY(-2px);
             box-shadow: 0 8px 20px rgba(79, 172, 254, 0.4);
+        }
+
+        .pub-authors {
+            color: var(--text-muted);
+            margin-bottom: 0.3rem;
+        }
+
+        .pub-venue {
+            color: var(--text-light);
+        }
+
+        .pub-status {
+            display: inline-block;
+            margin-top: 0.5rem;
+            padding: 2px 12px;
+            border-radius: 50px;
+            border: 1px solid var(--secondary-color);
+            color: var(--secondary-color);
+            font-size: 0.85rem;
+        }
+
+        .subheading {
+            font-size: 1.5rem;
+            color: var(--text-light);
+            margin: 3rem 0 1.5rem;
         }
     </style>
 </head>
@@ -568,295 +668,382 @@
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
+                <li><a href="#publications">Publications</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#research">Physics research</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </div>
     </nav>
 
+    <main>
     <!-- Hero Section -->
     <section id="home" class="hero">
         <div class="hero-content">
             <h1>Manoj Karnekar</h1>
-            <p class="subtitle">Robotics, AI Lead Engineer & Physicist</p>
+            <p class="subtitle">Robotics Lead | Autonomous Robots &amp; Robot Learning</p>
             <p class="description">
-            Bridging theoretical depth with industrial grit. 
-            I build robots for construction, agriculture, and urban infrastructure.
+                I build autonomous robots for construction sites and study how robots can
+                predict and navigate in unstructured environments.
             </p>
             <div class="cta-buttons">
-                <a href="#video" class="btn btn-primary">View Projects</a>
-                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                <a href="#publications" class="btn btn-primary">View publications</a>
+                <a href="#contact" class="btn btn-secondary">Get in touch</a>
             </div>
         </div>
     </section>
 
     <!-- About Section -->
     <section id="about" class="section fade-in">
-        <h2 class="section-title">About Me</h2>
+        <h2 class="section-title">About me</h2>
         <div class="about-content">
             <div class="about-image">
                 <div class="avatar">
-                    <i class="fas fa-robot"></i>
+                    <i class="fas fa-robot" aria-hidden="true"></i>
                 </div>
             </div>
             <div class="about-text">
                 <p>
-                    With over 3+ years of deep-tech industrial experience, 
-                    I bridge the gap between complex mathematical frameworks and real-world robotic deployment. 
-                    My journey evolved from researching String Theory to building autonomous systems that solve tangible challenges in construction, agriculture, and urban infrastructure.
+                    I am the Robotics Lead at Flo Mobility in Bengaluru, where I lead a team of 8 engineers
+                    building a 500 kg-payload construction AMR. We have deployed 10 robots on sites in Dubai,
+                    Saudi Arabia, and India for clients including L&amp;T and Sobha.
                 </p>
                 <p>
-                    I specialize in taking robotic products from 0 to 1 and scaling them from 1 to 10. 
-                    To date, I have engineered and deployed autonomous fleets across India, the UAE, and Japan, proving that robust software architecture 
-                    can thrive in the world's most unstructured environments.
+                    My background is in theoretical physics (M.Sc., IIT Bombay; research at IIT Madras), and I approach robotics from first principles and test ideas on real machines.
                 </p>
+                <p><strong>Research interests</strong></p>
+                <ul class="interest-list">
+                    <li>World action models and video-based world models for robot learning</li>
+                    <li>Learning-based navigation and self-supervised traversability estimation in unstructured sites</li>
+                    <li>Combining learned models with planning and predictive control</li>
+                </ul>
             </div>
         </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="section fade-in">
-        <h2 class="section-title">Technical Expertise</h2>
-        <div class="skills-grid">
-            <div class="skill-category">
-                <h3><i class="fas fa-robot"></i> Robotics & Autonomy</h3>
-                <p>ROS2, SLAM, Navigation, Path Planning, Sensor Fusion, Autonomous Systems, NAV2, EKF</p>
+    <!-- Publications Section -->
+    <section id="publications" class="section fade-in">
+        <h2 class="section-title">Publications &amp; patents</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="job-title">Return-absence reasoning: Self-supervised traversability estimation for unstructured environments</div>
+                <div class="pub-authors">M. Karnekar, O. Mandhane, G. Ramkumar, H. Purohit, R. Shah</div>
+                <div class="pub-venue">IEEE International Conference on Robotics and Automation (ICRA), 2027</div>
+                <span class="pub-status">Under review</span>
             </div>
-            <div class="skill-category">
-                <h3><i class="fas fa-code"></i> Programming</h3>
-                <p>Python, C/C++, MATLAB, FORTRAN, Bash, JavaScript, Mathematica</p>
+            <div class="timeline-item">
+                <div class="job-title">Robust 2D traversability mapping for construction AMRs via failure-mode-aware fusion of LiDAR geometry and monocular semantics</div>
+                <div class="pub-authors">M. Karnekar, O. Mandhane, G. Ramkumar</div>
+                <div class="pub-venue">Workshop at IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), USA, 2026</div>
+                <span class="pub-status">Accepted</span>
             </div>
-            <div class="skill-category">
-                <h3><i class="fas fa-cube"></i> Design & Simulation</h3>
-                <p>SolidWorks, Fusion 360, FEA, CFD, Gazebo, Isaac Sim, GD&T</p>
+            <div class="timeline-item">
+                <div class="job-title">Depth-assisted QR code relocalization for mobile robots via SVD plane normal estimation in 2D LiDAR maps</div>
+                <div class="pub-authors">M. Karnekar, G. Ramkumar</div>
+                <div class="pub-venue">IEEE 8th International Conference on Cybernetics, Cognition and Machine Learning Applications (ICCCMLA), Germany, 2026</div>
+                <span class="pub-status">Accepted</span>
             </div>
-            <div class="skill-category">
-                <h3><i class="fas fa-microchip"></i> Hardware & Sensors</h3>
-                <p>GPS-RTK, 3D/2D LiDAR, VIO, CAN/Serial Communication, AGX Orin, Jetson Xavier</p>
+            <div class="timeline-item">
+                <div class="job-title">Geometry-gated selective curation at the edge: A multi-camera DeepStream pipeline for mobile data collection</div>
+                <div class="pub-authors">G. Ramkumar, M. Karnekar</div>
+                <div class="pub-venue">IEEE 8th International Conference on Cybernetics, Cognition and Machine Learning Applications (ICCCMLA), Germany, 2026</div>
+                <span class="pub-status">Accepted</span>
             </div>
-            <div class="skill-category">
-                <h3><i class="fas fa-cloud"></i> Cloud & Systems</h3>
-                <p>AWS (Lambda, S3), Ubuntu, Docker, Networking, Data Pipeline Design</p>
-            </div>
-            <div class="skill-category">
-                <h3><i class="fas fa-brain"></i> AI & Machine Learning</h3>
-                <p>Computer Vision, Neural Networks, SVM, Random Forest, Feature Engineering</p>
+            <div class="timeline-item">
+                <div class="job-title">Patents (co-inventor, applications pending)</div>
+                <ul class="achievements">
+                    <li>System and method for localizing mobile robot, Application No. IN202641090014, 2026</li>
+                    <li>System and method for controlling mobile robot having passively articulated joint, Application No. IN202641113063, 2026</li>
+                </ul>
             </div>
         </div>
     </section>
 
     <!-- Experience Section -->
     <section id="experience" class="section fade-in">
-        <h2 class="section-title">Professional Experience</h2>
+        <h2 class="section-title">Experience</h2>
         <div class="timeline">
             <div class="timeline-item">
-                <div class="job-title">Robotics Engineer</div>
-                <div class="company">Flo Mobility Pvt Ltd, India</div>
-                <div class="date">December 2023 - Present</div>
+                <div class="job-title">Robotics Lead</div>
+                <div class="company">Flo Mobility Pvt. Ltd., Bengaluru</div>
+                <div class="date">Nov 2023 – Present</div>
                 <ul class="achievements">
-                    <li>Led AI-powered road anomaly detection system for Nissan using AGX Orin and ZED cameras, deployed in Japan</li>
-                    <li>Engineered autonomous material movement tugger bot for RACL Geartech with advanced navigation systems</li>
-                    <li>Deployed autonomous lawnmower at TVS with ROS2 navigation, GPS-RTK, achieving centimeter-level precision</li>
-                    <li>Spearheaded MMR deployment in Dubai with 500kg payload capacity, demonstrating international scalability</li>
-                    <li>Developed full-stack fleet monitoring web application with AWS cloud data pipelines</li>
-                    <li>Collaborated on digital twin research with IISc and University of Pennsylvania</li>
-                    <li>Built drone-based grout filling automation POC for construction applications</li>
-                    <li>Mentored 8+ robotics interns in autonomous systems development and ROS2 implementation</li>
+                    <li>Led a team of 8 engineers building a 500 kg-payload construction AMR; deployed 10 robots across sites in Dubai, Saudi Arabia, and India for clients including L&amp;T and Sobha.</li>
+                    <li>Built a label-free return-absence head for self-supervised traversability estimation, improving plan-and-drive success from 16.7% to 53.7% in simulation and detecting all blocked tracks.</li>
+                    <li>Built centimeter-level localization in GNSS-degraded environments by fusing 3D LiDAR and GPS-RTK.</li>
+                    <li>Designed a failure-mode-aware fusion of LiDAR and monocular semantics for 2D traversability mapping.</li>
+                    <li>Co-developed an on-device system for Nissan that saves only the useful camera frames during road surveys, storing about 1.5x fewer images and triggering the 4K camera on only about 1 in 85 pole sightings.</li>
+                    <li>Trained a robot manipulation policy for pick-and-place tasks from 50 human-demonstration episodes; collaborated with IISc and UPenn on digital-twin research.</li>
+                    <li>Designed a predictive controller for an articulated robot with a passive joint, inferring joint angle from body headings.</li>
                 </ul>
             </div>
-            
+
             <div class="timeline-item">
                 <div class="job-title">Robotics Software Engineer</div>
-                <div class="company">Solaris Robots, India</div>
-                <div class="date">June 2022 - July 2023</div>
+                <div class="company">Solaris Robots, Gurugram</div>
+                <div class="date">Jun 2022 – Jul 2023</div>
                 <ul class="achievements">
-                    <li>Architected ROS2 navigation stack with EKF sensor fusion and NAV2-based 2D LiDAR SLAM</li>
-                    <li>Developed patented localization algorithm integrating 270° LiDAR, RealSense camera, and QR codes</li>
-                    <li>Ported MICVISION localization stack to ROS2, enabling seamless framework integration</li>
-                    <li>Optimized local planners (DWA, Regulated Pure Pursuit) and global planners (A*, Dijkstra, SMAC 2D)</li>
-                    <li>Containerized ROS2 ecosystem using Docker for reliable deployment across hardware configurations</li>
-                </ul>
-            </div>
-            
-            <div class="timeline-item">
-                <div class="job-title">Board Member - Physics Curriculum Development</div>
-                <div class="company">Mithibai College, University of Mumbai</div>
-                <div class="date">2024 - Present</div>
-                <ul class="achievements">
-                    <li>Integrate robotics and AI trends with academic physics curriculum for NAAC 'A' Grade institution</li>
-                    <li>Design coursework bridging theoretical physics with practical robotics applications</li>
+                    <li>Developed a depth-camera QR-code method that lets a robot instantly recover its map position after a restart, with under 15 mm error within 3 m on a low-cost Raspberry Pi 4; validated on an airport floor-cleaning robot.</li>
+                    <li>Architected a ROS2 navigation stack with EKF sensor fusion and NAV2-based 2D LiDAR SLAM for disinfectant robots, and devised a localization algorithm combining LiDAR, RealSense, and QR codes.</li>
+                    <li>Ported the MICVISION localization stack to ROS2 and containerized the ecosystem with Docker for cross-hardware deployment.</li>
                 </ul>
             </div>
         </div>
     </section>
 
-    <!-- Video Showcase Section -->
-    <section id="video" class="section fade-in">
-        <h2 class="section-title" style="text-align: center;">Autonomous Wheel Barrow</h2>
+    <!-- Robot demos -->
+    <section id="video-wheelbarrow" class="section fade-in">
+        <h2 class="section-title" style="text-align: center;">Autonomous wheelbarrow</h2>
         <div class="video-container">
             <div class="video-wrapper">
-                <iframe 
-                    src="https://www.youtube.com/embed/HTP1ztIGXRo" 
-                    title="Autonomous Wheelbarrow" 
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                <iframe
+                    src="https://www.youtube.com/embed/HTP1ztIGXRo"
+                    title="Autonomous wheelbarrow"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                     allowfullscreen>
                 </iframe>
             </div>
             <p class="video-description">
-                Built with a proprietary multimodal sensor fusion 
-                algorithm, enabling precise indoor and outdoor navigation. With 
-                centimeter-level localization and real-time obstacle detection, 
-                it delivers a safe and reliable solution for unstructured construction environments.
+                Built with a multimodal sensor fusion algorithm for precise indoor and outdoor navigation.
+                With centimeter-level localization and real-time obstacle detection, it is designed for
+                unstructured construction environments.
             </p>
         </div>
     </section>
 
-    <section id="video" class="section fade-in">
-        <h2 class="section-title" style="text-align: center;">Autonomous Lawn Mower</h2>
+    <section id="video-lawnmower" class="section fade-in">
+        <h2 class="section-title" style="text-align: center;">Autonomous lawn mower</h2>
         <div class="video-container">
             <div class="video-wrapper">
-                <iframe 
-                    src="https://www.youtube.com/embed/sOlCvsHHaqU" 
-                    title="Autonomous Lawn Mower" 
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                <iframe
+                    src="https://www.youtube.com/embed/sOlCvsHHaqU"
+                    title="Autonomous lawn mower"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                     allowfullscreen>
                 </iframe>
             </div>
             <p class="video-description">
-                Bridging the gap between computer vision and outdoor automation, this mower utilizes RTK-GPS and Vision-IMU fusion to achieve high-accuracy navigation. 
-                With the ability to adjust cutting heights dynamically and detect obstacles in real-time, it provides a fully autonomous, safe, and professional-grade mowing solution.
-                Product is deployed at factories and airports.
+                This mower uses RTK-GPS and vision-IMU fusion for high-accuracy navigation, adjusts its
+                cutting height dynamically, and detects obstacles in real time. The product is deployed at
+                factories and airports.
             </p>
         </div>
     </section>
 
-    <section id="video" class="section fade-in">
-        <h2 class="section-title" style="text-align: center;">Drone for Agriculture Sprays</h2>
+    <section id="video-agri-drone" class="section fade-in">
+        <h2 class="section-title" style="text-align: center;">Drone for agriculture sprays</h2>
         <div class="video-container">
             <div class="video-wrapper">
-                <iframe 
-                    src="https://www.youtube.com/embed/CY2EzAmXGVs" 
-                    title="Agriculture Drone" 
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                <iframe
+                    src="https://www.youtube.com/embed/CY2EzAmXGVs"
+                    title="Agriculture spraying drone"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                     allowfullscreen>
                 </iframe>
             </div>
             <p class="video-description">
-                Featuring a 10L payload capacity, the system integrates advanced flight controllers with precision spray nozzles to ensure uniform coverage while minimizing chemical runoff. 
-                Designed for durability and ease of operation, it allows farmers to cover large areas of farmland in a fraction of the time required by manual methods, significantly increasing safety and operational productivity.
+                A 10 L payload drone that combines a flight controller with precision spray nozzles for
+                uniform coverage and less chemical runoff, so farmers can cover large areas faster than by hand.
             </p>
         </div>
     </section>
 
     <!-- Projects Section -->
     <section id="projects" class="section fade-in">
-        <h2 class="section-title">Other Notable Projects</h2>
+        <h2 class="section-title">Other projects</h2>
         <div class="projects-grid">
             <div class="project-card">
                 <div class="project-header">
-                    <div class="project-title">AI Road Anomaly Detection</div>
+                    <div class="project-title">Road anomaly data collection for Nissan</div>
                 </div>
                 <div class="project-content">
-                    <p>Developed an AI-powered road anomaly detection system for a global automotive leader, utilizing the NVIDIA AGX Orin and ZED stereo cameras. 
-                        This system, which features real-time cloud connectivity and high-precision classification, was successfully deployed in Japan to automate infrastructure reporting and predictive maintenance.</p>
+                    <p>Co-developed an on-device system, running on an NVIDIA AGX Orin with a multi-camera DeepStream pipeline, that saves only the useful camera frames during road surveys. It stores about 1.5x fewer images and triggers the 4K camera on only about 1 in 85 pole sightings.</p>
                 </div>
             </div>
-            
+
             <div class="project-card">
                 <div class="project-header">
-                    <div class="project-title">Retrofit Kit for Low Speed Autonomous Vehicle</div>
+                    <div class="project-title">Retrofit kit for low-speed autonomous vehicles</div>
                 </div>
                 <div class="project-content">
-                    <p>Developed a plug-and-play retrofit module powered by the Qualcomm compute board that transforms any low-speed manual vehicle into a fully autonomous robot. 
-                        Our solution was recognized as a National Finalist in the Qualcomm Design India Challenge (QDIC) 2023. 
-                        To protect the unique architecture of our hardware-agnostic navigation stack, we have filed a formal patent for the technology.</p>
+                    <p>Developed a plug-and-play retrofit module, powered by a Qualcomm compute board, that turns a low-speed manual vehicle into an autonomous robot. The solution was a National Finalist in the Qualcomm Design India Challenge (QDIC) 2023.</p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-header">
+                    <div class="project-title">MPPI controller (open source)</div>
+                </div>
+                <div class="project-content">
+                    <p>A vectorized (NumPy) sampling-based Model Predictive Path Integral controller running at 20 Hz with obstacle avoidance and deadlock recovery. It is deployed in production at Flo Mobility.</p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-header">
+                    <div class="project-title">General purpose robot, ROS2 (open source)</div>
+                </div>
+                <div class="project-content">
+                    <p>A 7-DOF mobile manipulator with a full URDF, Gazebo simulation, and MoveIt2 motion planning. Its manipulation policy was trained on 50 demonstration episodes.</p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-header">
+                    <div class="project-title">MICVISION ROS2 port (open source)</div>
+                </div>
+                <div class="project-content">
+                    <p>An industrial-grade localization stack ported to ROS2, which informed research on covariance-aware GPS-LiDAR pose fusion for indoor-outdoor transitions.</p>
                 </div>
             </div>
         </div>
+    </section>
 
-        <!-- ── Master's Research Projects ── -->
-        <h2 class="section-title" style="margin-top: 5rem;">Research Projects</h2>
+    <!-- Physics research -->
+    <section id="research" class="section fade-in">
+        <h2 class="section-title">Physics research</h2>
         <div class="msp-grid">
-
             <div class="msp-card">
                 <div class="msp-header">
-                    <div class="project-title">Topics in String Theory</div>
-                    <div class="msp-tag"><i class="fas fa-file-pdf"></i> &nbsp;Manoj K, P Ramadevi (IIT Bombay)</div>
+                    <div class="project-title">Tensor networks and dual-unitary circuits</div>
+                    <div class="msp-tag">Research Assistant, IIT Madras (Aug 2020 – May 2022)</div>
                 </div>
                 <div class="msp-body">
                     <p>
-                        <!-- TODO: Replace with your actual project description -->
-                        Explored the mathematical framework of String Theory as a candidate for quantum gravity, the unification of General Relativity with Quantum Mechanics. 
-                        Investigated vibrational modes of fundamental strings, their correspondence to elementary particles including the graviton, and 
-                        String Theory's role in superseding the Standard Model to unify all four fundamental forces within a single consistent framework.
+                        Applied tensor networks and dual-unitary circuits to compute correlation functions in non-integrable quantum systems.
+                        Studied operator entanglement in bipartite quantum gates and its role in thermalization dynamics.
                     </p>
-                    <a 
-                        href="https://drive.google.com/file/d/1qEp4sBYH3lXrHTqoA5H_LwYq6uVbOgt7/view"
-                        target="_blank"
-                        class="pdf-btn">
-                        <i class="fas fa-file-pdf"></i> View PDF
-                    </a>
                 </div>
             </div>
 
             <div class="msp-card">
                 <div class="msp-header">
                     <div class="project-title">Differential expansion method for knot invariants</div>
-                    <div class="msp-tag"><i class="fas fa-file-pdf"></i> &nbsp;Manoj K, P Ramadevi (IIT Bombay)</div>
+                    <div class="msp-tag">Master's project, IIT Bombay, with Prof. P. Ramadevi</div>
                 </div>
                 <div class="msp-body">
                     <p>
-                        <!-- TODO: Replace with your actual project description -->
-                        Investigated an open problem in Knot Theory, distinguishing mutant knots using knot invariants. 
-                        Computed HOMFLY polynomials and G-functions in symmetric representations for 10 and 11-crossing knots, including twist knots, to construct a master 
-                        HOMFLY polynomial where different parameters correspond to distinct knots. This work connects to knot-quiver correspondence and String Theory, 
-                        building on Edward Witten's discovery that vacuum expectation values of Wilson loop operators are topological invariants, bridging pure mathematics with theoretical physics
+                        Applied differential expansion to colored HOMFLY-PT polynomials of the Kinoshita–Terasaka/Conway mutant pair,
+                        and formulated an operator-based method for building higher G-functions, with a plan to extend it to 10- and
+                        11-crossing knots.
                     </p>
-                    <a 
+                    <a
                         href="https://drive.google.com/file/d/13n29R5925ZiZvu-0JNiyZ2cXJ0UHU1b6/view"
-                        target="_blank"
+                        target="_blank" rel="noopener"
                         class="pdf-btn">
-                        <i class="fas fa-file-pdf"></i> View PDF
+                        <i class="fas fa-file-pdf" aria-hidden="true"></i> View PDF
                     </a>
                 </div>
             </div>
 
+            <div class="msp-card">
+                <div class="msp-header">
+                    <div class="project-title">Topics in string theory</div>
+                    <div class="msp-tag">Master's project, IIT Bombay, with Prof. P. Ramadevi</div>
+                </div>
+                <div class="msp-body">
+                    <p>
+                        Counted photon and graviton modes in light-cone gauge and matched point-particle quantum states to scalar-field states.
+                    </p>
+                    <a
+                        href="https://drive.google.com/file/d/1qEp4sBYH3lXrHTqoA5H_LwYq6uVbOgt7/view"
+                        target="_blank" rel="noopener"
+                        class="pdf-btn">
+                        <i class="fas fa-file-pdf" aria-hidden="true"></i> View PDF
+                    </a>
+                </div>
+            </div>
         </div>
     </section>
-    
+
+    <!-- Skills Section -->
+    <section id="skills" class="section fade-in">
+        <h2 class="section-title">Technical skills</h2>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h3><i class="fas fa-robot" aria-hidden="true"></i> Robotics</h3>
+                <p>ROS/ROS2, NAV2, SLAM, MPPI, sensor fusion (EKF), LiDAR and VIO, MoveIt2, Gazebo</p>
+            </div>
+            <div class="skill-category">
+                <h3><i class="fas fa-brain" aria-hidden="true"></i> ML and data</h3>
+                <p>PyTorch, imitation learning, tensor networks, XGBoost, Random Forest</p>
+            </div>
+            <div class="skill-category">
+                <h3><i class="fas fa-microchip" aria-hidden="true"></i> Systems</h3>
+                <p>Docker, AWS, Azure, Jetson/AGX Orin, Qualcomm RB5, DeepStream, full-stack telemetry pipelines</p>
+            </div>
+            <div class="skill-category">
+                <h3><i class="fas fa-code" aria-hidden="true"></i> Languages</h3>
+                <p>Python, C++, C, Fortran, Java, HTML</p>
+            </div>
+        </div>
+
+        <h3 class="subheading">Education</h3>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h3>Indian Institute of Technology Bombay</h3>
+                <p>M.Sc. Physics, 2018 – 2020</p>
+                <p>GPA 8.1/10. Theoretical physics and high-energy physics.</p>
+            </div>
+            <div class="skill-category">
+                <h3>University of Mumbai</h3>
+                <p>B.Sc. Physics, 2015 – 2018</p>
+                <p>GPA 7/7</p>
+            </div>
+        </div>
+
+        <h3 class="subheading">Honors and engagement</h3>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h3>Honors</h3>
+                <p>Selected for Y Combinator Startup School (India cohort), 2026: one of 2,000 chosen from 25,000 applicants.</p>
+                <p>Accepted into the Entrepreneur First co-founder matching event in Bangalore: one of about 50 chosen from 3,000+ applicants.</p>
+                <p>IIT JAM 98.69 percentile. State top 1% in the National Graduate Physics Examination (NGPE) 2017.</p>
+            </div>
+            <div class="skill-category">
+                <h3>Community</h3>
+                <p>Board Member, Physics Curriculum Development, Mithibai College (University of Mumbai): integrated robotics and AI into physics coursework at a NAAC 'A'-grade institution.</p>
+                <p>Volunteer, IIT Bombay Alumni Association, Bangalore: organize recurring alumni meetups.</p>
+            </div>
+        </div>
+    </section>
+
     <!-- Contact Section -->
     <section id="contact" class="section fade-in">
-        <h2 class="section-title">Get In Touch</h2>
+        <h2 class="section-title">Get in touch</h2>
         <div class="contact-grid">
             <div class="contact-item">
-                <i class="fas fa-envelope"></i>
+                <i class="fas fa-envelope" aria-hidden="true"></i>
                 <h3>Email</h3>
                 <a href="mailto:manojkarnekar1@gmail.com">manojkarnekar1@gmail.com</a>
             </div>
             <div class="contact-item">
-                <i class="fas fa-phone"></i>
-                <h3>Phone</h3>
-                <a href="tel:+919321599744">+91 9321599744</a>
-            </div>
-            <div class="contact-item">
-                <i class="fab fa-linkedin"></i>
+                <i class="fab fa-linkedin" aria-hidden="true"></i>
                 <h3>LinkedIn</h3>
-                <a href="https://www.linkedin.com/in/manoj-kar/" target="_blank">linkedin.com/in/manojkarnekar</a>
+                <a href="https://www.linkedin.com/in/manoj-kar/" target="_blank" rel="noopener me">linkedin.com/in/manoj-kar</a>
             </div>
             <div class="contact-item">
-                <i class="fas fa-map-marker-alt"></i>
+                <i class="fab fa-github" aria-hidden="true"></i>
+                <h3>GitHub</h3>
+                <a href="https://github.com/manojkarnekar" target="_blank" rel="noopener me">github.com/manojkarnekar</a>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
                 <h3>Location</h3>
                 <p>Bengaluru, Karnataka, India</p>
             </div>
         </div>
     </section>
+    </main>
 
     <!-- Footer -->
     <footer>
-        <p>&copy; 2025 Manoj Karnekar. All rights reserved.</p>
-        <p>Robotics Engineer & Physicist | Bridging Theory with Innovation</p>
+        <p>&copy; 2026 Manoj Karnekar. All rights reserved.</p>
+        <p>Robotics Lead | Autonomous Robots &amp; Robot Learning</p>
     </footer>
 
     <script>
@@ -871,17 +1058,13 @@
 
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                document.querySelector(this.getAttribute('href')).scrollIntoView({
-                    behavior: 'smooth'
-                });
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    e.preventDefault();
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
             });
         });
-
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
-        };
 
         const observer = new IntersectionObserver(function(entries) {
             entries.forEach(entry => {
@@ -889,40 +1072,9 @@
                     entry.target.classList.add('visible');
                 }
             });
-        }, observerOptions);
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
 
-        document.querySelectorAll('.fade-in').forEach(el => {
-            observer.observe(el);
-        });
-
-        document.querySelectorAll('.skill-category, .project-card, .contact-item, .msp-card').forEach(card => {
-            card.addEventListener('mouseenter', function() {
-                this.style.transform = 'translateY(-10px) scale(1.02)';
-            });
-            card.addEventListener('mouseleave', function() {
-                this.style.transform = 'translateY(0) scale(1)';
-            });
-        });
-
-        window.addEventListener('load', function() {
-            const heroTitle = document.querySelector('.hero h1');
-            const originalText = heroTitle.textContent;
-            function typeWriter(element, text, speed = 100) {
-                let i = 0;
-                element.innerHTML = '';
-                function type() {
-                    if (i < text.length) {
-                        element.innerHTML += text.charAt(i);
-                        i++;
-                        setTimeout(type, speed);
-                    }
-                }
-                type();
-            }
-            setTimeout(() => {
-                typeWriter(heroTitle, originalText, 150);
-            }, 500);
-        });
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
     </script>
 </body>
 </html>
